@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">GFG | Change App Language</string>
+    <string name="selected_language">English</string>
+    <string name="language">Welcome to GeeksForGeeks</string>
+
+    <string name="breakfast">Breakfast</string>
+    <string name="dinner">Dinner</string>
+    <string name="supper">Supper</string>
+    <string name="all_type">All Type</string>
+
+    <string name="italy">Italy</string>
+    <string name="russia">Russia</string>
+    <string name="india">India</string>
+    <string name="all_cuisines">All Cuisines</string>
+
+    <string-array name="type_display_names">
+        <item>@string/all_type</item>
+        <item>@string/breakfast</item>
+        <item>@string/dinner</item>
+        <item>@string/supper</item>
+    </string-array>
+
+    <string-array name="type_keys">
+        <item></item>
+        <item>breakfast</item>
+        <item>dinner</item>
+        <item>supper</item>
+    </string-array>
+
+    <string-array name="cuisine_display_names">
+        <item>@string/all_cuisines</item>
+        <item>@string/india</item>
+        <item>@string/italy</item>
+        <item>@string/russia</item>
+    </string-array>
+
+    <string-array name="cuisine_keys">
+        <item></item>
+        <item>India</item>
+        <item>Italy</item>
+        <item>Russia</item>
+    </string-array>
+
+    <string name="pasta">Pasta</string>
+    <string name="pasta_rep_1">Boil the pasta: Bring a pot of salted water to a boil. Add the pasta and cook for 1–2 minutes less than indicated on the package (until al dente). Reserve about half a cup of pasta water before draining.</string>
+    <string name="pasta_rep_2">Make a quick dressing: While the pasta is cooking, heat some olive oil or butter in a skillet. Lightly fry chopped garlic (and a pinch of chili flakes if desired) until fragrant.</string>
+    <string name="pasta_rep_3">Mix: Transfer the finished pasta to the skillet with the oil. Add the reserved pasta water, a handful of grated cheese (parmesan), and stir everything quickly over the heat for 1 minute until the sauce becomes creamy and coats every noodle.</string>
+
+    <string name="pizza">Pizza</string>
+    <string name="pizza_rep_1">Prepare the base: Take ready-made yeast dough (or mix 250g flour, 150ml warm water, a teaspoon of yeast, and a pinch of salt). Roll it into a thin circle on a baking sheet lined with parchment paper.</string>
+    <string name="pizza_rep_2">Add toppings: Spread tomato sauce (or ketchup with dried basil) over the base. Evenly distribute shredded mozzarella cheese and your favorite ingredients: salami slices, mushrooms, or vegetables.</string>
+    <string name="pizza_rep_3">Bake: Place the pizza in an oven preheated to maximum (220–250°C) on the bottom rack. Bake for 8–12 minutes until the crust is golden and the cheese is completely melted and bubbling.</string>
+
+    <string name="lazaniya">Lasagna</string>
+    <string name="lazaniya_rep_1">Prepare two sauces: Bolognese: Fry minced meat with onion, garlic, and grated carrots, add tomato paste (or crushed tomatoes) and simmer for 15–20 minutes. Bechamel: Melt 50g of butter, stir in 50g of flour, and gradually pour in 500ml of milk, stirring constantly until the sauce thickens (like thin sour cream).</string>
+    <string name="lazaniya_rep_2">Assemble the layers: Take a rectangular baking dish. Pour some sauce on the bottom, then lay out lasagna sheets (pre-boil if indicated on the package). Spread a layer of bolognese on top, pour over bechamel, and sprinkle with grated cheese. Repeat the layers 3–4 times.</string>
+    <string name="lazaniya_rep_3">Bake until crusty: Pour the remaining bechamel generously over the last layer of sheets and sprinkle thickly with cheese (parmesan is best). Bake in the oven at 180°C for about 30–40 minutes until the top is golden brown.</string>
+
+    <string name="salo">Salo (Cured Pork Fat)</string>
+    <string name="salo_rep_1">Prepare the fat: Take a fresh piece of pork fat (preferably with meat layers). Cut it into large rectangular pieces 5–7 cm wide so that the salt can penetrate better.</string>
+    <string name="salo_rep_2">Make a dry mix: Mix plenty of coarse rock salt (the fat won\'t take more than needed), black ground pepper, and minced garlic. You can add dried paprika or a bay leaf for aroma.</string>
+    <string name="salo_rep_3">Salt and wait: Generously rub each piece with the mixture on all sides. Place in a container or wrap in parchment and leave at room temperature for a day, then put in the refrigerator for 3–5 days.</string>
+
+    <string name="chicken_kiev">Chicken Kiev</string>
+    <string name="chicken_kiev_rep_1">Prepare the flavorful filling: Mix soft butter with finely chopped dill, a pinch of salt, and a drop of lemon juice. Form this mixture into small \"bullets\" (ovals) and put them in the freezer for 15–20 minutes so the butter becomes firm.</string>
+    <string name="chicken_kiev_rep_2">Form the cutlet: Take a chicken fillet and carefully pound it through plastic wrap so as not to tear it. Place the frozen butter in the center of the fillet and wrap it tightly with the meat so there are no gaps (otherwise the butter will leak during frying).</string>
+    <string name="chicken_kiev_rep_3">Make a double breading and fry: Roll the cutlet first in flour, then in beaten egg, then in breadcrumbs. For durability, repeat again: egg again and breadcrumbs again. Deep fry (or fry in plenty of oil) until golden brown for 5 minutes, then finish in the oven (180°C) for another 10–15 minutes.</string>
+
+    <string name="borsch">Borsch</string>
+    <string name="borsch_rep_1">Cook the base (Broth): Place meat (beef on the bone or pork) in cold water, bring to a boil, skim the foam, and simmer on low heat for 1.5–2 hours. 30 minutes before it\'s done, add diced potatoes and shredded fresh cabbage.</string>
+    <string name="borsch_rep_2">Prepare the sauté (Zazharka): Fry onions and carrots in a pan. Add grated beets, drizzle them with lemon juice or vinegar (so the borsch stays bright red), add tomato paste and a little broth. Sauté the vegetables for 10 minutes until soft.</string>
+    <string name="borsch_rep_3">Combine and let sit: Transfer the sauté to the pot with the meat and potatoes. Add salt, sugar to taste, a bay leaf, and finely chopped garlic with herbs. Bring to a boil, turn off the heat, and be sure to let the borsch sit for 20–30 minutes under a lid.</string>
+
+    <string name="сhicken_tikka_masala">Chicken Tikka Masala</string>
+    <string name="сhicken_tikka_masala_rep_1">Marinate and fry the chicken: Cut chicken fillet into pieces. Mix natural yogurt with lemon juice and spices (garam masala, turmeric, cumin, chili powder). Leave the chicken in this marinade for at least 30 minutes, then fry in a pan until golden brown (ideally with slight char marks).</string>
+    <string name="сhicken_tikka_masala_rep_2">Prepare the spicy base (Masala): In the same pan, fry finely chopped onion, grated ginger, and garlic. Add pureed tomatoes (passata) or tomato paste with water. Simmer the sauce on low heat for 10–15 minutes until it is thick and fragrant.</string>
+    <string name="сhicken_tikka_masala_rep_3">Add cream and combine: Pour heavy cream (20–30%) into the tomato base, stir until a delicate orange color is achieved. Return the fried chicken to the sauce, salt to taste, and warm everything together for another 5 minutes. Serve with basmati rice or naan bread.</string>
+
+    <string name="сhapati">Chapati</string>
+    <string name="сhapati_rep_1">Knead the dough: Mix whole wheat flour (atta) with a pinch of salt. Gradually pour in warm water and add a spoonful of vegetable oil. Knead with your hands for about 5 minutes until the dough becomes soft and elastic. Let it \"rest\" under a towel for 15 minutes.</string>
+    <string name="сhapati_rep_2">Roll out the flatbreads: Divide the dough into small balls about the size of a chicken egg. Sprinkle the table with flour and roll each ball into a very thin, even circle (about 15–20 cm in diameter). The thinner you roll it, the more tender the chapati will be.</string>
+    <string name="сhapati_rep_3">Fry in a dry pan: Heat a skillet (no oil!). Place the flatbread and fry for 30 seconds until bubbles appear. Flip and fry for another 30 seconds. Secret: immediately brush the hot finished flatbread with a piece of butter (ghee) and stack them so they stay soft.</string>
+
+    <string name="сurry">Curry</string>
+    <string name="сurry_rep_1">Create a flavorful base: Heat oil in a deep skillet. Fry finely chopped onion until golden, then add minced garlic, fresh ginger, and spices: curry powder (or a mix of turmeric, cumin, and coriander). Heat the spices for 1 minute to release their aroma.</string>
+    <string name="сurry_rep_2">Add main ingredients: Add chopped chicken or vegetables (potatoes, cauliflower, chickpeas) to the pan. Stir thoroughly so that every piece is coated in the spicy oil. Pour in coconut milk or pureed tomatoes so the liquid almost completely covers the food.</string>
+    <string name="сurry_rep_3">Simmer until ready: Cover with a lid and simmer on low heat for 15–20 minutes (for vegetables) or 25–30 minutes (for meat). At the very end, add a pinch of salt, a little sugar to balance the taste, and squeeze a lime wedge. Serve hot with rice or previously prepared chapati.</string>
+
+</resources>
